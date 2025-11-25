@@ -1,11 +1,17 @@
 tkinter-hello-world
+
 A simple Tkinter application that displays a "Hello World" message in a graphical user interface. This project serves as a basic template for getting started with Python GUI development using Tkinter.
 Features
 
 Clean, minimal GUI displaying a "Hello World" message
+
 Modular code structure separating GUI logic from application entry point
+
 Unit tests included for main functionality
+
 Easy to extend and customize
+
+
 
 Project Structure
 tkinter-hello-world
@@ -37,9 +43,16 @@ bash   python -m venv venv
 Install dependencies:
 
 bash   pip install -r requirements.txt
+
 Usage
+
 To start the application, run:
+
+
+
 bashpython src/main.py
+
+
 This will open a window displaying the "Hello World" message.
 Running Tests
 To run the unit tests:
